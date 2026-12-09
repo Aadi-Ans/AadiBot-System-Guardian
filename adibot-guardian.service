@@ -1,0 +1,13 @@
+
+[Unit]
+Description=AadiBot Guardian
+After=network.target
+
+
+[Service]
+User=aaditya
+ExecStart=/bin/bash /home/aaditya/aadibot_guardian/scripts/guardian.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
